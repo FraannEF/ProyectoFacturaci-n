@@ -1,0 +1,17 @@
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.csproj.AssemblyReference.cache
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.FrmClientes.resources
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.Properties.Resources.resources
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.csproj.GenerateResource.cache
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.csproj.CoreCompileInputs.cache
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.FrmLogin.resources
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.FrmProductos.resources
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.FrmRegistro.resources
+C:\Users\franc\source\repos\Proyecto\Proyecto\bin\Debug\Proyecto.exe.config
+C:\Users\franc\source\repos\Proyecto\Proyecto\bin\Debug\Proyecto.exe
+C:\Users\franc\source\repos\Proyecto\Proyecto\bin\Debug\Proyecto.pdb
+C:\Users\franc\source\repos\Proyecto\Proyecto\bin\Debug\MySql.Data.dll
+C:\Users\franc\source\repos\Proyecto\Proyecto\bin\Debug\MySql.Data.xml
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.csproj.Up2Date
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.exe
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.pdb
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.exe.config
