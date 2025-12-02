@@ -15,3 +15,5 @@ C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.csproj.Up2Date
 C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.exe
 C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.pdb
 C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.exe.config
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.FrmPrincipal.resources
+C:\Users\franc\source\repos\Proyecto\Proyecto\obj\Debug\Proyecto.FrmVenta.resources

@@ -111,5 +111,12 @@ namespace Proyecto
         {
 
         }
+
+        private void button1_Click(object sender, EventArgs e)
+        {
+            FrmLogin menu = new FrmLogin(); // Crear instancia del formulario destino
+            menu.Show();                  // Mostrar ese formulario
+            this.Hide();                  // Ocultar el formulario actual
+        }
     }
 }
